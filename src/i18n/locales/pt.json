@@ -1,0 +1,21 @@
+{
+    "amountOfPeopleInRoom": "Quantidade de pessoas na sala",
+    "amountOfElectronicDevices": "Quantidade de dispositivos eletrônicos na sala",
+    "isTheRoomRectangular": "A sala é retangular?",
+    "lengthInMeters": "Comprimento da sala (em metros)",
+    "widthInMeters": "Largura da sala (em metros)",
+    "areaInSquareMeters": "Área da sala (em metros quadrados)",
+    "amountOfOneSquareMeterWindows": "Metros quadrados de janelas",
+    "receivesMorningSunlight": "A sala recebe luz solar pela manhã?",
+    "receivesAfternoonSunlight": "A sala recebe luz solar à tarde?",
+    "calculate": "Calcular",
+    "error": {
+        "amountOfPeopleInRoom": "Por favor, insira um número válido de pessoas (0 ou mais).",
+        "amountOfElectronicDevices": "Por favor, insira um número válido de dispositivos eletrônicos (0 ou mais).",
+        "lengthInMeters": "Por favor, insira um comprimento válido (0 ou mais).",
+        "widthInMeters": "Por favor, insira uma largura válida (0 ou mais).",
+        "areaInSquareMeters": "Por favor, insira uma área válida (0 ou mais).",
+        "amountOfOneSquareMeterWindows": "Por favor, insira um número válido de metros quadrados de janelas (0 ou mais)."
+    },
+    "response": "A BTU necessária para a sala é: {{btu}} BTU."
+}

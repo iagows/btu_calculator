@@ -1,0 +1,21 @@
+{
+    "amountOfPeopleInRoom": "Amount of people in the room",
+    "amountOfElectronicDevices": "Amount of electronic devices in the room",
+    "isTheRoomRectangular": "Is the room rectangular?",
+    "lengthInMeters": "Length of the room (in meters)",
+    "widthInMeters": "Width of the room (in meters)",
+    "areaInSquareMeters": "Area of the room (in square meters)",
+    "amountOfOneSquareMeterWindows": "Windows in square meter",
+    "receivesMorningSunlight": "Does the room receive morning sunlight?",
+    "receivesAfternoonSunlight": "Does the room receive afternoon sunlight?",
+    "calculate": "Calculate",
+    "error": {
+        "amountOfPeopleInRoom": "Please enter a valid number of people (0 or more).",
+        "amountOfElectronicDevices": "Please enter a valid number of electronic devices (0 or more).",
+        "lengthInMeters": "Please enter a valid length (0 or more).",
+        "widthInMeters": "Please enter a valid width (0 or more).",
+        "areaInSquareMeters": "Please enter a valid area (0 or more).",
+        "amountOfOneSquareMeterWindows": "Please enter a valid number of windows in square meters (0 or more)."
+    },
+    "response": "The required BTU for the room is: {{btu}} BTU."
+}

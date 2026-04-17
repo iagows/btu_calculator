@@ -1,0 +1,40 @@
+{
+  "name": "outro",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "homepage": "https://iagows.github.io/btu_calculator",
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "bunx --bun @biomejs/biome check --write"
+  },
+  "dependencies": {
+    "classnames": "^2.5.1",
+    "i18next-browser-languagedetector": "^8.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-hook-form": "^7.72.1",
+    "react-i18next": "^17.0.4",
+    "typebox": "^1.1.27"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@rolldown/plugin-babel": "^0.2.2",
+    "@types/babel__core": "^7.20.5",
+    "@types/node": "^24.12.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "globals": "^17.4.0",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.58.0",
+    "vite": "^8.0.4",
+    "@biomejs/biome": "2.4.12",
+    "gh-pages": "^6.3.0"
+  }
+}

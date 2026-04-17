@@ -1,0 +1,13 @@
+{
+    "recommendations": [
+        "biomejs.biome",
+        "oven.bun-vscode",
+        "streetsidesoftware.code-spell-checker-portuguese-brazilian",
+        "streetsidesoftware.code-spell-checker",
+        "naumovs.color-highlight",
+        "ms-vscode.makefile-tools",
+        "yzhang.markdown-all-in-one",
+        "davidanson.vscode-markdownlint",
+        "formulahendry.auto-rename-tag"
+    ]
+}
